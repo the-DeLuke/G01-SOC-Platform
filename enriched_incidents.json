@@ -1,0 +1,40 @@
+[
+    {
+        "username": "user01",
+        "source_ip": "192.168.1.10",
+        "failed_attempts": 3,
+        "successful_login": true,
+        "related_events": [
+            "EVT001",
+            "EVT002",
+            "EVT003",
+            "EVT004"
+        ],
+        "detection_rule": "Multiple Failed Logins Followed by Successful Login",
+        "severity": "HIGH",
+        "severity_score": 75,
+        "asset_context": {
+            "ip_address": "192.168.1.10",
+            "asset_found": true,
+            "hostname": "WIN-CLIENT-03",
+            "operating_system": "Windows 11",
+            "department": "Finance",
+            "criticality": "High"
+        },
+        "threat_context": {
+            "ip_address": "192.168.1.10",
+            "threat_found": true,
+            "threat_category": "Suspicious Login Activity",
+            "severity": "High",
+            "source": "Synthetic Threat Feed"
+        },
+        "user_context": {
+            "username": "user01",
+            "user_found": true,
+            "full_name": "Synthetic User 01",
+            "department": "Finance",
+            "role": "Financial Analyst",
+            "account_status": "Active"
+        }
+    }
+]
