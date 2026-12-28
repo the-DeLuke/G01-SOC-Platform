@@ -1,0 +1,33 @@
+
+{
+    "192.168.1.25": {
+        "hostname": "WIN-CLIENT-01",
+        "operating_system": "Windows 11",
+        "department": "Finance",
+        "criticality": "High"
+    },
+    "192.168.1.30": {
+        "hostname": "LINUX-SERVER-01",
+        "operating_system": "Ubuntu Linux",
+        "department": "IT",
+        "criticality": "Critical"
+    },
+    "192.168.1.40": {
+        "hostname": "WIN-CLIENT-02",
+        "operating_system": "Windows 10",
+        "department": "HR",
+        "criticality": "Medium"
+    },
+    "192.168.1.10": {
+        "hostname": "WIN-CLIENT-03",
+        "operating_system": "Windows 11",
+        "department": "Finance",
+        "criticality": "High"
+    },
+    "192.168.1.20": {
+        "hostname": "WIN-CLIENT-04",
+        "operating_system": "Windows 10",
+        "department": "IT",
+        "criticality": "Medium"
+    }
+}

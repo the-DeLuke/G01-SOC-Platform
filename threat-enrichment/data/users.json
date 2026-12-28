@@ -1,0 +1,33 @@
+
+{
+    "djohnson": {
+        "full_name": "Daniel Johnson",
+        "department": "Finance",
+        "role": "Financial Analyst",
+        "account_status": "Active"
+    },
+    "asmith": {
+        "full_name": "Alex Smith",
+        "department": "IT",
+        "role": "System Administrator",
+        "account_status": "Active"
+    },
+    "rthomas": {
+        "full_name": "Ryan Thomas",
+        "department": "HR",
+        "role": "HR Executive",
+        "account_status": "Disabled"
+    },
+    "user01": {
+        "full_name": "Synthetic User 01",
+        "department": "Finance",
+        "role": "Financial Analyst",
+        "account_status": "Active"
+    },
+    "user02": {
+        "full_name": "Synthetic User 02",
+        "department": "IT",
+        "role": "System Administrator",
+        "account_status": "Active"
+    }
+}

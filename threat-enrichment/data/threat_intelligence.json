@@ -1,0 +1,28 @@
+
+{
+    "203.0.113.10": {
+        "threat_category": "Command and Control",
+        "severity": "Critical",
+        "source": "Synthetic Threat Feed"
+    },
+    "198.51.100.25": {
+        "threat_category": "Scanning Activity",
+        "severity": "Medium",
+        "source": "Synthetic Threat Feed"
+    },
+    "192.0.2.50": {
+        "threat_category": "Suspicious Activity",
+        "severity": "High",
+        "source": "Synthetic Threat Feed"
+    },
+    "192.168.1.10": {
+        "threat_category": "Suspicious Login Activity",
+        "severity": "High",
+        "source": "Synthetic Threat Feed"
+    },
+    "192.168.1.20": {
+        "threat_category": "Repeated Failed Login Attempts",
+        "severity": "Medium",
+        "source": "Synthetic Threat Feed"
+    }
+}
